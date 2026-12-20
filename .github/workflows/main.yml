@@ -16,6 +16,7 @@ jobs:
           bash p3.sh
           bash p4.sh
           bash p5.sh
+          bash p6.sh
           wget -q https://services.gradle.org/distributions/gradle-8.2-bin.zip
           unzip -q gradle-8.2-bin.zip
           ./gradle-8.2/bin/gradle wrapper --gradle-version 8.2
